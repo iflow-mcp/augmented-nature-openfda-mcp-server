@@ -1,11 +1,10 @@
 {
-  "name": "fda-server",
+  "name": "@iflow-mcp/augmented-nature-openfda-mcp-server",
   "version": "0.1.0",
   "description": "A Model Context Protocol server",
-  "private": true,
   "type": "module",
   "bin": {
-    "fda-server": "./build/index.js"
+    "iflow-mcp_augmented-nature-openfda-mcp-server": "./build/index.js"
   },
   "files": [
     "build"
